@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="62dp"
+    android:layout_marginHorizontal="16dp"
+    android:layout_marginVertical="6dp"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <com.google.android.material.imageview.ShapeableImageView
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:src="@drawable/img_1"
+        app:shapeAppearanceOverlay="@style/CircleImage"
+        android:scaleType="centerCrop"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        android:id="@+id/image_flag"
+        />
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="18sp"
+        android:text="USD"
+        android:textStyle="bold"
+        android:textColor="#333333"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toEndOf="@id/image_flag"
+        android:layout_marginStart="22dp"
+        android:id="@+id/txt_valyuta_type"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintVertical_bias="0.3"
+        />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="AQSH dollari"
+        android:textSize="14sp"
+        android:textColor="#808080"
+        android:id="@+id/txt_valyuta_info"
+        app:layout_constraintStart_toStartOf="@id/txt_valyuta_type"
+        app:layout_constraintTop_toBottomOf="@id/txt_valyuta_type"
+        />
+
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="12200.12 UZS"
+        android:textColor="#333333"
+        android:textSize="16sp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="12dp"
+        android:textStyle="bold"
+        android:id="@+id/text_valyuta_to_uz"
+        />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="0.21%"
+        android:textColor="#808080"
+        android:textSize="14sp"
+        app:layout_constraintTop_toBottomOf="@id/text_valyuta_to_uz"
+        app:layout_constraintEnd_toStartOf="@id/icon_status"
+        android:layout_marginEnd="7dp"
+        android:id="@+id/text_valyuta_procent"
+        />
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/ic_arrow_up_green"
+        app:layout_constraintTop_toBottomOf="@id/text_valyuta_to_uz"
+        app:layout_constraintEnd_toEndOf="@id/text_valyuta_to_uz"
+        android:id="@+id/icon_status"
+        app:layout_constraintBottom_toBottomOf="@id/text_valyuta_procent"
+        />
+
+
+
+    <View
+        android:layout_width="215dp"
+        android:layout_height="1dp"
+        android:background="#DCDCDC"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
